@@ -1,0 +1,68 @@
+================================================================================
+PREDICTIVE MODEL PERFORMANCE REPORT
+================================================================================
+
+[1] VOLATILITY PREDICTOR (Regression)
+--------------------------------------------------------------------------------
+Train R² Score:        0.6446
+Test R² Score:         -0.1631
+Train MSE:             584010.30
+Test MSE:              1640290.85
+Train MAE:             227.49
+Test MAE:              526.73
+CV MSE (5-fold):       1715615.13 ± 1505973.93
+Train Size:            1,846 samples
+Test Size:             462 samples
+
+Top 10 Important Features (Volatility):
+  pnl_rolling_std_7d             0.1801
+  prev_pnl                       0.1697
+  pnl_rolling_mean_7d            0.1488
+  pnl_rolling_std_3d             0.1280
+  pnl_rolling_mean_3d            0.1177
+  prev_num_trades                0.0529
+  sentiment_value                0.0502
+  avg_position_size              0.0362
+  leverage_proxy                 0.0343
+  trades_rolling_mean_3d         0.0283
+
+[2] PROFITABILITY CLASSIFIER (Classification)
+--------------------------------------------------------------------------------
+Train Accuracy:        0.9198
+Test Accuracy:         0.5801
+CV Accuracy (5-fold):  0.5303 ± 0.0611
+Train Size:            1,846 samples
+Test Size:             462 samples
+
+Class Distribution (Test Set):
+  Profit            252 ( 54.5%)
+  Break-even        155 ( 33.5%)
+  Loss               55 ( 11.9%)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+  Break-even       0.50      0.46      0.48       155
+        Loss       0.35      0.11      0.17        55
+      Profit       0.63      0.76      0.69       252
+
+    accuracy                           0.58       462
+   macro avg       0.49      0.44      0.44       462
+weighted avg       0.55      0.58      0.56       462
+
+
+Top 10 Important Features (Profitability):
+  pnl_rolling_mean_3d            0.1076
+  pnl_rolling_mean_7d            0.0866
+  avg_position_size              0.0814
+  trades_rolling_mean_3d         0.0753
+  pnl_rolling_std_3d             0.0747
+  leverage_proxy                 0.0747
+  prev_pnl                       0.0740
+  num_trades                     0.0724
+  prev_num_trades                0.0724
+  sentiment_value                0.0708
+
+================================================================================
+Model training complete!
+================================================================================

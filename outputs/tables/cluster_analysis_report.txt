@@ -1,0 +1,100 @@
+================================================================================
+TRADER BEHAVIORAL ARCHETYPES - CLUSTER ANALYSIS REPORT
+================================================================================
+
+Clustering Method: KMEANS
+Number of Clusters: 4
+Total Traders: 32
+
+Clustering Quality Metrics:
+  Silhouette Score:       0.1167
+  Calinski-Harabasz:     7.38
+  Davies-Bouldin:        1.2652
+
+================================================================================
+CLUSTER PROFILES
+================================================================================
+
+[Cluster 0] CONSERVATIVE SCALPERS
+--------------------------------------------------------------------------------
+Size: 14 traders (43.8%)
+
+Performance:
+  Mean Total PnL:        $411,207.19
+  Mean Win Rate:         58.5%
+  PnL Std Dev:           $13,130.69
+
+Behavior:
+  Mean Trades:           9669
+  Mean Leverage:         10.72x
+  Mean Position Size:    $8,230.43
+  Long Ratio:            55.6%
+
+Characteristics:
+  PnL Consistency:       0.42
+  Trade Consistency:     0.81
+  Sharpe Proxy:          31.94
+
+[Cluster 1] MIXED PROFILE 1
+--------------------------------------------------------------------------------
+Size: 16 traders (50.0%)
+
+Performance:
+  Mean Total PnL:        $107,959.05
+  Mean Win Rate:         33.9%
+  PnL Std Dev:           $20,614.78
+
+Behavior:
+  Mean Trades:           3177
+  Mean Leverage:         7.98x
+  Mean Position Size:    $8,042.27
+  Long Ratio:            41.1%
+
+Characteristics:
+  PnL Consistency:       0.17
+  Trade Consistency:     0.74
+  Sharpe Proxy:          6.88
+
+[Cluster 2] CONSISTENT WINNERS
+--------------------------------------------------------------------------------
+Size: 1 traders (3.1%)
+
+Performance:
+  Mean Total PnL:        $1,592,824.51
+  Mean Win Rate:         61.0%
+  PnL Std Dev:           $150,311.43
+
+Behavior:
+  Mean Trades:           3818
+  Mean Leverage:         18.14x
+  Mean Position Size:    $33,569.10
+  Long Ratio:            49.2%
+
+Characteristics:
+  PnL Consistency:       0.44
+  Trade Consistency:     0.70
+  Sharpe Proxy:          10.60
+
+[Cluster 3] CONSISTENT WINNERS
+--------------------------------------------------------------------------------
+Size: 1 traders (3.1%)
+
+Performance:
+  Mean Total PnL:        $931,567.10
+  Mean Win Rate:         71.9%
+  PnL Std Dev:           $74,471.64
+
+Behavior:
+  Mean Trades:           21192
+  Mean Leverage:         44.07x
+  Mean Position Size:    $4,528.36
+  Long Ratio:            52.5%
+
+Characteristics:
+  PnL Consistency:       0.45
+  Trade Consistency:     0.73
+  Sharpe Proxy:          12.51
+
+================================================================================
+Cluster analysis complete!
+================================================================================
